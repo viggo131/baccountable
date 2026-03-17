@@ -1,0 +1,64 @@
+# ============================================================
+# Accountability Pet — .gitignore
+# ============================================================
+
+# --- LOCAL DATA (NEVER COMMIT — contains personal schedule & health data) ---
+user_data.json
+config.json
+
+# --- SECRETS (never commit API keys or env files) ---
+.env
+.env.*
+*.pem
+*.key
+
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+
+# --- Virtual Environments ---
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
